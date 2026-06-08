@@ -1,0 +1,1993 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<title>OMAR FAROUK LAMOUCHI | Software Developer - Portfolio</title>
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+		rel="stylesheet" />
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+		rel="stylesheet" />
+	<link rel="stylesheet" type='text/css'
+		href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+	<script id="tailwind-config">
+		tailwind.config = {
+			darkMode: "class",
+			theme: {
+				extend: {
+					colors: {
+						"surface-container-high": "var(--surface-container-high)",
+						"on-background": "var(--on-background)",
+						"on-surface-variant": "var(--on-surface-variant)",
+						"on-tertiary-fixed-variant": "var(--on-tertiary-fixed-variant)",
+						"primary": "var(--primary)",
+						"on-secondary": "var(--on-secondary)",
+						"outline-variant": "var(--outline-variant)",
+						"surface-dim": "var(--surface-dim)",
+						"outline": "var(--outline)",
+						"primary-fixed": "var(--primary-fixed)",
+						"surface-container-highest": "var(--surface-container-highest)",
+						"error-dim": "var(--error-dim)",
+						"tertiary": "var(--tertiary)",
+						"inverse-primary": "var(--inverse-primary)",
+						"surface-container": "var(--surface-container)",
+						"primary-fixed-dim": "var(--primary-fixed-dim)",
+						"on-secondary-container": "var(--on-secondary-container)",
+						"secondary-container": "var(--secondary-container)",
+						"tertiary-fixed-dim": "var(--tertiary-fixed-dim)",
+						"tertiary-container": "var(--tertiary-container)",
+						"tertiary-fixed": "var(--tertiary-fixed)",
+						"inverse-surface": "var(--inverse-surface)",
+						"on-secondary-fixed-variant": "var(--on-secondary-fixed-variant)",
+						"surface-bright": "var(--surface-bright)",
+						"surface": "var(--surface)",
+						"on-surface": "var(--on-surface)",
+						"inverse-on-surface": "var(--inverse-on-surface)",
+						"secondary-fixed-dim": "var(--secondary-fixed-dim)",
+						"surface-container-lowest": "var(--surface-container-lowest)",
+						"on-tertiary": "var(--on-tertiary)",
+						"on-primary-container": "var(--on-primary-container)",
+						"surface-variant": "var(--surface-variant)",
+						"error": "var(--error)",
+						"surface-container-low": "var(--surface-container-low)",
+						"on-secondary-fixed": "var(--on-secondary-fixed)",
+						"on-tertiary-container": "var(--on-tertiary-container)",
+						"background": "var(--background)",
+						"on-error": "var(--on-error)",
+						"on-primary-fixed-variant": "var(--on-primary-fixed-variant)",
+						"secondary-fixed": "var(--secondary-fixed)",
+						"on-primary-fixed": "var(--on-primary-fixed)",
+						"on-tertiary-fixed": "var(--on-tertiary-fixed)",
+						"secondary-dim": "var(--secondary-dim)",
+						"on-error-container": "var(--on-error-container)",
+						"error-container": "var(--error-container)",
+						"on-primary": "var(--on-primary)",
+						"secondary": "var(--secondary)",
+						"tertiary-dim": "var(--tertiary-dim)",
+						"primary-dim": "var(--primary-dim)",
+						"surface-tint": "var(--surface-tint)",
+						"primary-container": "var(--primary-container)"
+					},
+					fontFamily: {
+						"headline": ["Inter"],
+						"body": ["Inter"],
+						"label": ["Inter"]
+					},
+					borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+				},
+			},
+		}
+	</script>
+	<style>
+		:root {
+			--primary: #9bdadb;
+			--primary-fixed: #9bdadb;
+			--primary-fixed-dim: #9bdadb;
+			--inverse-primary: #246162;
+			--on-primary-fixed-variant: #021615;
+			--on-primary-fixed: #000000;
+			--on-primary: #000000;
+			--primary-dim: #dab36a;
+			--surface-tint: #e9c176;
+			--primary-container: #5d4201;
+			--on-primary-container: #f3cb7f;
+
+			--surface-container-high: #1f2020;
+			--on-background: #e7e5e4;
+			--on-surface-variant: #acabaa;
+			--on-tertiary-fixed-variant: #666666;
+			--on-secondary: #202020;
+			--outline-variant: #484848;
+			--surface-dim: #000000;
+			--outline: #767575;
+			--error-dim: #555555;
+			--tertiary: #fbf9f8;
+			--surface-container: #191a1a;
+			--on-secondary-container: #c1bfbe;
+			--secondary-container: #3b3b3b;
+			--tertiary-fixed-dim: #e7e5e4;
+			--tertiary-container: #edeaea;
+			--tertiary-fixed: #f5f3f3;
+			--inverse-surface: #fcf9f8;
+			--on-secondary-fixed-variant: #5c5b5b;
+			--surface-bright: #2c2c2c;
+			--surface: #000000;
+			--on-surface: #e7e5e4;
+			--inverse-on-surface: #565555;
+			--secondary-fixed-dim: #d6d4d3;
+			--surface-container-lowest: #000000;
+			--on-tertiary: #5f5f5f;
+			--surface-variant: #252626;
+			--error: #777777;
+			--surface-container-low: #131313;
+			--on-secondary-fixed: #3f3f3f;
+			--on-tertiary-container: #575757;
+			--background: #000000;
+			--on-error: #222222;
+			--secondary-fixed: #e4e2e1;
+			--on-tertiary-fixed: #494a4a;
+			--secondary-dim: #9f9d9d;
+			--on-error-container: #888888;
+			--error-container: #333333;
+			--secondary: #9f9d9d;
+			--tertiary-dim: #edeaea;
+		}
+
+		body {
+			background-color: var(--background);
+			color: var(--on-background);
+			font-family: 'Inter', sans-serif;
+		}
+
+		.nav-link.active {
+			color: var(--primary) !important;
+			font-weight: 700;
+			text-decoration: underline;
+			text-decoration-thickness: 2px;
+			text-underline-offset: 8px;
+		}
+
+		html {
+			scroll-behavior: smooth;
+			scroll-padding-top: 80px;
+		}
+
+		.material-symbols-outlined {
+			font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+		}
+
+		::-webkit-scrollbar {
+			width: 4px;
+		}
+
+		::-webkit-scrollbar-track {
+			background: var(--surface-dim);
+		}
+
+		::-webkit-scrollbar-thumb {
+			background: var(--surface-container-high);
+			border-radius: 2px;
+		}
+
+		::-webkit-scrollbar-thumb:hover {
+			background: var(--primary);
+		}
+
+		.floating-icon {
+			position: absolute;
+			pointer-events: none;
+			z-index: 0;
+			opacity: 0.15;
+			animation: floatSlow linear infinite;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+		}
+
+		@keyframes floatSlow {
+			0% {
+				transform: translateY(0px) translateX(0px) rotate(0deg);
+			}
+
+			25% {
+				transform: translateY(-15px) translateX(8px) rotate(3deg);
+			}
+
+			50% {
+				transform: translateY(0px) translateX(15px) rotate(0deg);
+			}
+
+			75% {
+				transform: translateY(15px) translateX(8px) rotate(-3deg);
+			}
+
+			100% {
+				transform: translateY(0px) translateX(0px) rotate(0deg);
+			}
+		}
+
+		.about-section {
+			position: relative;
+			overflow: hidden;
+		}
+
+		.about-content {
+			position: relative;
+			z-index: 2;
+		}
+
+		.floating-icon i {
+			font-size: inherit;
+			display: inline-block;
+		}
+
+		.floating-icon::before,
+		.floating-icon::after {
+			display: none !important;
+		}
+
+		.lines-canvas {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			pointer-events: none;
+			z-index: 1;
+		}
+
+		/* Mobile Sidebar Styles */
+		.sidebar {
+			position: fixed;
+			top: 0;
+			right: -100%;
+			width: 280px;
+			height: 100vh;
+			background-color: var(--surface);
+			z-index: 1000;
+			transition: right 0.3s ease-in-out;
+			padding: 80px 24px 24px 24px;
+			box-shadow: -4px 0 20px rgba(0, 0, 0, 0.5);
+			border-left: 1px solid var(--outline-variant);
+		}
+
+		.sidebar.open {
+			right: 0;
+		}
+
+		.sidebar .nav-link {
+			display: block;
+			padding: 12px 0;
+			font-size: 18px;
+			text-align: left;
+		}
+
+		.sidebar-overlay {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background-color: rgba(0, 0, 0, 0.7);
+			z-index: 999;
+			opacity: 0;
+			visibility: hidden;
+			transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+		}
+
+		.sidebar-overlay.open {
+			opacity: 1;
+			visibility: visible;
+		}
+
+
+
+		.hamburger {
+			display: none;
+			cursor: pointer;
+			z-index: 1001;
+			position: fixed;
+			top: 20px;
+			right: 20px;
+		}
+
+		.hamburger span {
+			display: block;
+			width: 25px;
+			height: 2px;
+			background-color: var(--on-surface);
+			margin: 5px 0;
+			transition: all 0.3s ease;
+		}
+
+		.hamburger.open span:nth-child(1) {
+			transform: rotate(45deg) translate(5px, 5px);
+		}
+
+		.hamburger.open span:nth-child(2) {
+			opacity: 0;
+		}
+
+		.hamburger.open span:nth-child(3) {
+			transform: rotate(-45deg) translate(7px, -6px);
+		}
+
+		/* @media (max-width: 768px) { */
+		/* 	.desktop-nav { */
+		/* 		display: none !important; */
+		/* 	} */
+		/**/
+		/* 	.hamburger { */
+		/* 		display: block; */
+		/* 	} */
+		/**/
+		/* 	nav { */
+		/* 		padding: 16px 20px !important; */
+		/* 	} */
+		/* } */
+
+		@media (max-width: 768px) {
+			.desktop-nav {
+				display: none !important;
+			}
+
+			.hamburger {
+				display: block;
+			}
+
+			nav {
+				padding: 16px 20px !important;
+				justify-content: flex-end !important;
+			}
+		}
+	</style>
+</head>
+
+<body class="flex flex-col min-h-screen">
+	<!-- Mobile Hamburger Menu -->
+	<div class="hamburger" id="hamburger">
+		<span></span>
+		<span></span>
+		<span></span>
+	</div>
+
+	<!-- Sidebar Overlay -->
+	<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+	<!-- Sidebar -->
+	<div class="sidebar" id="sidebar">
+		<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200 block py-3"
+			href="#">Home</a>
+		<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200 block py-3"
+			href="#tech-stack">Tech Stack</a>
+		<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200 block py-3"
+			href="#projects">Projects</a>
+		<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200 block py-3"
+			href="#about">About</a>
+		<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200 block py-3"
+			href="#contact">Contact</a>
+		<div class="mt-6 pt-6 border-t border-outline-variant">
+			<button
+				class="bg-primary text-on-primary px-5 py-2 text-xs font-bold uppercase tracking-widest rounded-sm hover:brightness-110 transition-all w-full">Resume</button>
+		</div>
+	</div>
+
+	<nav
+		class="w-full sticky top-0 z-50 bg-black flex justify-between items-center px-28 py-4 max-w-full mx-auto transition-all duration-300 ease-in-out">
+		<div class="desktop-nav hidden md:flex gap-8 items-center" id="nav-container">
+			<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200"
+				href="#">Home</a>
+			<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200"
+				href="#tech-stack">Tech Stack</a>
+			<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200"
+				href="#projects">Projects</a>
+			<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200"
+				href="#about">About</a>
+			<a class="nav-link font-['Inter'] antialiased tracking-tight text-sm font-medium uppercase text-[#9f9d9d] hover:text-[#e7e5e4] transition-colors duration-200"
+				href="#contact">Contact</a>
+		</div>
+		<a href="RESUME_Omar_Farouk_Lamouchi.pdf" target="_blank" download
+			class="bg-primary text-on-primary px-5 py-2 text-xs font-bold uppercase tracking-widest rounded-sm hover:brightness-110 transition-all hidden md:block">
+			Resume
+		</a>
+	</nav>
+
+
+
+	<main class="flex-grow">
+		<section id="hero"
+			class="min-h-[819px] flex flex-col justify-center px-8  border-b border-on-tertiary-fixed-variant rounded-[8px]  md:px-24 bg-surface py-20">
+			<div class="max-w-4xl space-y-6 hero-content">
+				<span class="label-md uppercase tracking-[0.3em] text-primary font-semibold">Software
+					developer</span>
+				<h1
+					class="text-6xl md:text-8xl font-extrabold font-headline tracking-tighter leading-none text-on-background">
+					OMAR FAROUK LAMOUCHI</h1>
+				<p
+					class="text-xl md:text-2xl font-medium bg-primary w-fit text-black max-w-2xl leading-relaxed">
+					Software Developer/ Fullstack Developer. <br />
+				</p>
+				<span class="text-on-surface text:xl">Building scalable backend systems and robust
+					APIs.</span>
+
+				<div class="pt-10">
+					<a class="inline-flex items-center gap-4 px-8 py-4 bg-surface-container-high border-l-2 border-primary hover:bg-surface-container-highest transition-all group"
+						href="#projects">
+						<span
+							class="text-sm font-bold uppercase tracking-widest text-on-surface">View
+							Projects</span>
+						<span
+							class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+					</a>
+				</div>
+			</div>
+		</section>
+
+
+
+
+		<!-- skills -->
+
+		<section class="py-32 px-8  md:px-24 bg-surface relative overflow-hidden" id="tech-stack">
+			<!-- Dashed Bottom Fade Grid - Adapted to portfolio colors -->
+			<div class="absolute inset-0 z-0 pointer-events-none"
+				style="background-image: linear-gradient(to right, rgba(155, 218, 219, 0.15) 1px, transparent 1px), linear-gradient(to bottom, rgba(155, 218, 219, 0.15) 1px, transparent 1px); background-size: 20px 20px; background-position: 0 0, 0 0; mask-image: repeating-linear-gradient(to right, black 0px, black 3px, transparent 3px, transparent 8px), repeating-linear-gradient(to bottom, black 0px, black 3px, transparent 3px, transparent 8px), radial-gradient(ellipse 100% 80% at 50% 100%, #000 50%, transparent 90%); -webkit-mask-image: repeating-linear-gradient(to right, black 0px, black 3px, transparent 3px, transparent 8px), repeating-linear-gradient(to bottom, black 0px, black 3px, transparent 3px, transparent 8px), radial-gradient(ellipse 100% 80% at 50% 100%, #000 50%, transparent 90%); mask-composite: intersect; -webkit-mask-composite: source-in;">
+			</div>
+
+			<div class="max-w-6xl mx-auto relative z-10">
+				<div class="mb-24 flex flex-col items-center">
+					<span class="text-on-surface font-black text-4xl">
+						<p>My Tech Stack</p>
+						<div class="h-px w-[265px] bg-primary"></div>
+					</span>
+				</div>
+
+				<!-- Main Tech Stack - 4x3 Grid -->
+				<div class="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-12 mb-20">
+					<!-- Node.js -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-nodejs-plain colored text-5xl group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">Node.js</span>
+					</div>
+					<!-- NestJS -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-nestjs-original colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">NestJS</span>
+					</div>
+					<!-- Express -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-express-original colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">Express</span>
+					</div>
+					<!-- TypeScript -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-typescript-original colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">TypeScript</span>
+					</div>
+					<!-- JavaScript -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-javascript-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">JavaScript</span>
+					</div>
+					<!-- PostgreSQL -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-postgresql-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">PostgreSQL</span>
+					</div>
+					<!-- Next.js -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-nextjs-plain  text-5xl group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">Next.js</span>
+					</div>
+					<!-- React -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-react-original colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">React</span>
+					</div>
+					<!-- Tailwind CSS -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-tailwindcss-original colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">Tailwind</span>
+					</div>
+					<!-- Docker -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-docker-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">Docker</span>
+					</div>
+					<!-- Git -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-git-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">Git</span>
+					</div>
+					<!-- Jest -->
+					<div class="flex flex-col items-center gap-3 group">
+						<i
+							class="devicon-jest-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+						<span
+							class="text-sm font-medium text-on-surface-variant group-hover:text-primary transition-colors">Jest</span>
+					</div>
+				</div>
+
+				<!-- Other Technologies -->
+				<div class="flex flex-col items-center">
+					<h3 class="text-xl font-bold text-on-surface mb-8 w-fit text-center">Other
+						technologies I use
+					</h3>
+					<div class="flex flex-wrap gap-x-8 gap-y-6 justify-center">
+						<!-- PHP -->
+						<div class="flex flex-col items-center gap-2 group">
+							<i
+								class="devicon-php-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+							<span
+								class="text-xs font-medium text-on-surface-variant group-hover:text-primary transition-colors">PHP</span>
+						</div>
+						<!-- MySQL -->
+						<div class="flex flex-col items-center gap-2 group">
+							<i
+								class="devicon-mysql-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+							<span
+								class="text-xs font-medium text-on-surface-variant group-hover:text-primary transition-colors">MySQL</span>
+						</div>
+						<!-- HTML5 -->
+						<div class="flex flex-col items-center gap-2 group">
+							<i
+								class="devicon-html5-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+							<span
+								class="text-xs font-medium text-on-surface-variant group-hover:text-primary transition-colors">HTML5</span>
+						</div>
+						<!-- CSS3 -->
+						<div class="flex flex-col items-center gap-2 group">
+							<i
+								class="devicon-css3-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+							<span
+								class="text-xs font-medium text-on-surface-variant group-hover:text-primary transition-colors">CSS3</span>
+						</div>
+						<!-- Python -->
+						<div class="flex flex-col items-center gap-2 group">
+							<i
+								class="devicon-python-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+							<span
+								class="text-xs font-medium text-on-surface-variant group-hover:text-primary transition-colors">Python</span>
+						</div>
+						<!-- Bash -->
+						<div class="flex flex-col items-center gap-2 group">
+							<i
+								class="devicon-bash-plain  text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+							<span
+								class="text-xs font-medium text-on-surface-variant group-hover:text-primary transition-colors">Bash</span>
+						</div>
+						<div class="flex flex-col items-center gap-2 group">
+							<i
+								class="devicon-playwright-plain colored text-5xl text-on-surface-variant group-hover:text-primary transition-all duration-300 group-hover:scale-110"></i>
+							<span
+								class="text-xs font-medium text-on-surface-variant group-hover:text-primary transition-colors">Playwright</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!--  PROJECTS SECTION -->
+		<section class="py-32 px-8 md:px-24 border-b border-on-tertiary-fixed-variant rounded-[8px] bg-surface relative overflow-hidden"
+			id="projects">
+			<!-- Cyan/Turquoise Orb Grid Background -->
+			<div class="absolute inset-0 pointer-events-none "
+				style="background: var(--surface); background-image: linear-gradient(to right, rgba(155, 218, 219, 0.08) 1px, #00000075 1px), linear-gradient(to bottom, rgba(155, 218, 219, 0.08) 1px, transparent 1px), radial-gradient(circle at 50% 60%, rgba(155, 218, 219, 0.15) 0%, rgba(155, 218, 219, 0.05) 40%, transparent 70%); background-size: 40px 40px, 40px 40px, 100% 100%;">
+			</div>
+
+			<div class="relative z-10">
+				<div class="mb-20">
+					<span class="text-on-surface font-black text-4xl">Projects
+						<div class="h-px w-[145px] bg-primary"></div>
+					</span>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-8">
+					<!-- Project 1: Crawlsome -->
+					<div
+						class="project-card bg-surface-container-low rounded-lg overflow-hidden flex flex-col">
+						<div class="relative w-full aspect-[16/9] overflow-hidden">
+							<img src="./crawlsome.png" alt="Crawlsome SEO Audit Tool"
+								class="w-full h-full object-cover">
+							<div
+								class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+							</div>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3 class="text-xl font-bold text-on-surface mb-2">Crawlsome
+							</h3>
+							<p class="text-on-surface-variant text-sm mb-2 leading-relaxed">
+								SEO audit web application that analyses multiple SEO
+								criteria
+								categories, detects issues, and generates action-driven
+								recommendations to improve search visibility.
+							</p>
+							<p class="text-on-surface-variant text-l mb-4 leading-relaxed">
+								Technologies: #TypeScript #JavaScript #NestJS
+								#Playwright
+								#NextJS #React #Postman #Docker #PostgreSQL #jest
+							</p>
+							<div class="flex gap-3 mb-4 flex-wrap">
+								<i
+									class="devicon-nodejs-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-typescript-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-javascript-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-nestjs-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-jest-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-nextjs-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-react-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-docker-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-postgresql-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+
+								<i
+									class="devicon-playwright-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+
+								<i
+									class="devicon-postman-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+
+
+								<i
+									class="devicon-bash-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+
+
+							</div>
+							<div class="space-y-2 mb-4">
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>TypeScript</span><span>98.3%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 98.3%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>JavaScript</span><span>1.7%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 1.7%"></div>
+									</div>
+								</div>
+							</div>
+							<div
+								class="flex gap-4 pt-4 border-t border-outline-variant mt-auto">
+								<a target="_blank"
+									href="https://github.com/OmarFK11/Crawlsome/"
+									class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group"><i
+										class="devicon-github-plain text-xl"></i><span
+										class="text-sm">GitHub</span></a>
+								<a target="_blank"
+									href="https://www.youtube.com/watch?v=EqIgOHPcEWA"
+									class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group"><span
+										class="material-symbols-outlined text-xl">open_in_new</span><span
+										class="text-sm">Demo</span></a>
+								<a target="_blank" href="https://crawlsome.netlify.app/"
+									class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group"><span
+										class="material-symbols-outlined text-xl">language</span><span
+										class="text-sm">Live</span></a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Project 2: MedHive -->
+					<div
+						class="project-card bg-surface-container-low rounded-lg overflow-hidden flex flex-col">
+						<div class="relative w-full aspect-[16/9] overflow-hidden">
+							<img src="./medhive.png" alt="MedHive AI Appointment System"
+								class="w-full h-full object-cover">
+							<div
+								class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+							</div>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3 class="text-xl font-bold text-on-surface mb-2">MedHive</h3>
+							<p class="text-on-surface-variant text-sm mb-2 leading-relaxed">
+								Doctors appointment & management system with AI
+								algorithms that
+								suggest the most relevant specialist based on input
+								symptoms,
+								proximity and other data.
+							</p>
+							<p class="text-on-surface-variant text-xs mb-4 leading-relaxed">
+								Technologies: #PHP #HTML #CSS #JavaScript #Apache
+								#Python #MySQL
+							</p>
+							<div class="flex gap-3 mb-4 flex-wrap">
+								<i
+									class="devicon-php-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-html5-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-css3-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-javascript-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-apache-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-python-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-mysql-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+							</div>
+							<div class="space-y-2 mb-4">
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>PHP</span><span>54.2%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 54.2%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>CSS</span><span>15.5%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 15.5%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>JavaScript</span><span>13.3%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 13.3%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>HTML</span><span>13.1%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 13.1%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>Python</span><span>2.8%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 2.8%"></div>
+									</div>
+								</div>
+							</div>
+							<div
+								class="flex gap-4 pt-4 border-t border-outline-variant mt-auto">
+								<a target="_blank"
+									href="https://github.com/OmarFK11/Medhive-Case-Study"
+									class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group"><i
+										class="devicon-github-plain text-xl"></i><span
+										class="text-sm">GitHub</span></a>
+								<a target="_blank"
+									href="https://www.youtube.com/watch?v=wQBdzQMvE2s"
+									class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group"><span
+										class="material-symbols-outlined text-xl">open_in_new</span><span
+										class="text-sm">Demo</span></a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Project 3: LinguaLuna -->
+					<div
+						class="project-card bg-surface-container-low rounded-lg overflow-hidden flex flex-col">
+						<div class="relative w-full aspect-[16/9] overflow-hidden">
+							<img src="./lingualuna.png"
+								alt="LinguaLuna gamified language platform"
+								class="w-full h-full object-cover">
+							<div
+								class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+							</div>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3 class="text-xl font-bold text-on-surface mb-2">LinguaLuna
+							</h3>
+							<p class="text-on-surface-variant text-sm mb-2 leading-relaxed">
+								Kids English & French gamified learning platform.
+								Teachers
+								create quizzes/writing tasks, AI generates assessments
+								from any
+								topic. Engaging, adaptive and fun.
+							</p>
+							<p class="text-on-surface-variant text-xs mb-4 leading-relaxed">
+								Technologies: #NodeJS #TypeScript #Express #NextJS
+								#React
+								#MongoDB
+							</p>
+							<div class="flex gap-3 mb-4 flex-wrap">
+								<i
+									class="devicon-nodejs-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-typescript-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-express-original text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-nextjs-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-react-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-mongodb-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+
+								<i
+									class="devicon-vercel-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+							</div>
+							<div class="space-y-2 mb-4">
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>TypeScript</span><span>90.5%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 90.5%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>JavaScript</span><span>8.1%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 8.1%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>CSS</span><span>1.1%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 1.1%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>HTML</span><span>0.3%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 0.3%"></div>
+									</div>
+								</div>
+							</div>
+							<div
+								class="flex gap-4 pt-4 border-t border-outline-variant mt-auto">
+								<a target="_blank"
+									href="https://lingual-adventures-clubhouse-lrgcnpadq-omarfk11s-projects.vercel.app/signin"
+									class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group"><span
+										class="material-symbols-outlined text-xl">language</span><span
+										class="text-sm">Live</span></a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Project 4: Nim-with-Minimax -->
+					<div
+						class="project-card bg-surface-container-low rounded-lg overflow-hidden flex flex-col">
+						<div class="relative w-full aspect-[16/9] overflow-hidden">
+							<img src="./nim.png" alt="Nim game with Minimax AI"
+								class="w-full h-full object-cover">
+							<div
+								class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+							</div>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3 class="text-xl font-bold text-on-surface mb-2">
+								Nim-with-Minimax</h3>
+							<p class="text-on-surface-variant text-sm mb-2 leading-relaxed">
+								Player vs computer Nim game featuring an optimized
+								Minimax
+								algorithm implementation with alpha-beta pruning,
+								showcasing
+								adversarial search and game theory.
+							</p>
+							<p class="text-on-surface-variant text-xs mb-4 leading-relaxed">
+								Technologies: #Python #Pygame
+							</p>
+							<div class="flex gap-3 mb-4 flex-wrap">
+								<i
+									class="devicon-python-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-pygame-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+							</div>
+							<div class="space-y-2 mb-4">
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>Python</span><span>100%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 100%"></div>
+									</div>
+								</div>
+							</div>
+							<div
+								class="flex gap-4 pt-4 border-t border-outline-variant mt-auto">
+								<a target="_blank"
+									href="https://github.com/OmarFK11/nim-with-minmax"
+									class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group"><i
+										class="devicon-github-plain text-xl"></i><span
+										class="text-sm">GitHub</span></a>
+							</div>
+						</div>
+					</div>
+
+					<!-- Project 5: Shorta (URL Shortener) -->
+					<div
+						class="project-card bg-surface-container-low rounded-lg overflow-hidden flex flex-col">
+						<div class="relative w-full aspect-[16/9] overflow-hidden">
+							<img src="./shorta.png" alt="Shorta URL Shortener Dashboard"
+								class="w-full h-full object-cover">
+							<div
+								class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent">
+							</div>
+						</div>
+						<div class="p-6 flex flex-col flex-grow">
+							<h3 class="text-xl font-bold text-on-surface mb-2">Shorta</h3>
+							<p class="text-on-surface-variant text-sm mb-2 leading-relaxed">
+								A fast and reliable URL shortener that transforms long
+								links
+								into clean, shareable URLs in seconds. It integrates
+								Google Safe
+								Browsing to automatically detect and block malicious or
+								unsafe
+								destinations, ensuring every shortened link is secure.
+								Designed
+								for simplicity and trust, it helps users share links
+								confidently
+								without compromising safety.
+							</p>
+							<p class="text-on-surface-variant text-xs mb-4 leading-relaxed">
+								Technologies: #NodeJS #JavaScript #Express #React
+								#MongoDB
+							</p>
+							<div class="flex gap-3 mb-4 flex-wrap">
+								<i
+									class="devicon-nodejs-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-javascript-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-express-original text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-react-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+								<i
+									class="devicon-mongodb-plain text-2xl text-on-surface-variant hover:text-primary transition-all duration-200 hover:scale-110 cursor-pointer"></i>
+
+
+							</div>
+							<div class="space-y-2 mb-4">
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>JavaScript</span><span>76.8%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 76.8%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>CSS</span><span>20.9%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 20.9%"></div>
+									</div>
+								</div>
+								<div>
+									<div
+										class="flex justify-between text-xs text-on-surface-variant mb-1">
+										<span>HTML</span><span>2.3%</span>
+									</div>
+									<div
+										class="h-1 bg-surface-container-highest rounded-full overflow-hidden">
+										<div class="progress-bar h-full bg-primary rounded-full"
+											style="width: 2.3%"></div>
+									</div>
+								</div>
+							</div>
+							<div
+								class="flex gap-4 pt-4 border-t border-outline-variant mt-auto">
+								<a target="_blank"
+									href="https://github.com/OmarFK11/Shorta"
+									class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group"><i
+										class="devicon-github-plain text-xl"></i><span
+										class="text-sm">GitHub</span></a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+		<!-- about section -->
+
+		<section class="py-32 px-8 border-b border-on-tertiary-fixed-variant rounded-[8px] md:px-24 bg-[#000001]/30 bg-[radial-gradient(circle,_#bcbcbc_1.68px,_transparent_1.68px)] bg-[size:100px_100px] about-section"
+			id="about">
+			<canvas id="lines-canvas" class="lines-canvas"></canvas>
+			<div class="py-24 px-8 md:px-24 about-content">
+
+				<div class="flex flex-col gap-24">
+					<span class="text-on-surface font-black text-4xl">About
+
+						<div class="h-px w-[110px] bg-primary"></div>
+					</span>
+
+
+					<!-- 01 // Who am i? -->
+					<div class="text-center" data-section="1">
+						<h2
+							class="text-xl font-black uppercase tracking-[0.4em] text-on-tertiary-fixed-variant mb-8">
+							01 // Who am i?
+						</h2>
+						<p
+							class="text-2xl text-left md:text-3xl font-light leading-snug text-on-surface-variant max-w-4xl mx-auto">
+							I'm a
+							<span class="text-on-surface font-medium">software
+								developer</span>
+							driven by curiosity, problem-solving,
+							and continuous learning. I enjoy turning
+							<span class="text-on-surface font-medium">complex
+								challenges</span>
+							into
+							<span class="text-on-surface font-medium">practical solutions
+							</span>
+							through attention to detail,
+							<span class="text-on-surface font-medium"> adaptability</span>,
+							and a strong
+							sense of
+							responsibility. I value clean work,
+							<span class="text-on-surface font-medium">continuous
+								improvement</span>,
+							and
+							the opportunity to learn something new every day.
+						</p>
+					</div>
+
+					<!-- 02 // Experience -->
+					<div class="text-center" data-section="2">
+						<h2
+							class="text-xl font-black uppercase tracking-[0.4em] text-on-tertiary-fixed-variant mb-8">
+							02 // Experience
+						</h2>
+						<p
+							class="text-2xl text-left md:text-3xl font-light leading-snug text-on-surface-variant max-w-4xl mx-auto">
+							I have gained experience as a freelance
+							software developer, <span
+								class="text-on-surface font-medium">building
+								websites</span> and <span
+								class="text-on-surface font-medium">
+								developing and
+								maintaining APIs</span>. I have also strengthened my
+							skills through internships, working on <span
+								class="text-on-surface font-medium">real-world
+								software</span>.
+							<br />On spare time, I
+							actively create <span class="text-on-surface font-medium">
+
+								personal projects </span>to learn new technologies,
+							explore different
+							software architectures, and continuously improve my skills
+							through hands-on practice.
+						</p>
+					</div>
+					<!-- 03 // Education -->
+					<div class="text-center" data-section="3">
+						<h2
+							class="text-xl font-black uppercase tracking-[0.4em] text-on-tertiary-fixed-variant mb-8">
+							03 // Education
+						</h2>
+						<p
+							class="text-2xl text-left md:text-3xl font-light leading-snug text-on-surface-variant max-w-4xl mx-auto">
+							I hold a <span class="text-on-surface font-medium">Mathematics
+								Baccalaureate diploma</span> and a <span
+								class="text-on-surface font-medium">
+								Bachelor's degree</span> in <span
+								class="text-on-surface font-medium">
+								Computer Science and Software Engineering.</span>
+							Throughout my academic journey, I consistently demonstrated
+							<span class="text-on-surface font-medium">excellent
+								performance</span>.
+							<br />and was a <span class="text-on-surface font-medium">
+								top student</span> in my cohort.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+
+
+
+
+
+		<!-- contact section -->
+
+
+		<section class="py-32 px-8 md:px-24 bg-surface" id="contact">
+			<div class="max-w-6xl mx-auto">
+				<div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24">
+					<!-- Left side: Text content -->
+					<div class="space-y-12">
+						<h2
+							class="text-4xl md:text-6xl font-extrabold tracking-tighter text-on-background">
+							LET'S <p class="italic">CONNECT.</p>
+
+						</h2>
+
+						<p class="text-xl text-secondary-dim max-w-xl">
+							Currently open to
+							interesting
+							opportunities.</p>
+					</div>
+
+					<!-- Right side: Social links -->
+					<div class="space-y-8">
+						<!-- GitHub -->
+						<a target="_blank" href="https://github.com/OmarFK11"
+							class="group flex items-center gap-4 text-on-surface-variant hover:text-primary transition-colors">
+							<i class="devicon-github-plain text-3xl"></i>
+							<div>
+								<div
+									class="text-sm font-medium uppercase tracking-wider text-on-surface-variant group-hover:text-primary transition-colors">
+									GitHub</div>
+								<div class="text-base font-mono text-on-surface">
+									/OmarFK11</div>
+							</div>
+						</a>
+
+						<!-- LinkedIn -->
+						<a target="_blank"
+							href="https://www.linkedin.com/in/omar-farouk-lamouchi-1622a7294/"
+							class="group flex items-center gap-4 text-on-surface-variant hover:text-primary transition-colors">
+							<i class="devicon-linkedin-plain text-3xl"></i>
+							<div>
+								<div
+									class="text-sm font-medium uppercase tracking-wider text-on-surface-variant group-hover:text-primary transition-colors">
+									LinkedIn</div>
+								<div class="text-base font-mono text-on-surface">
+									omar-farouk-lamouchi</div>
+							</div>
+						</a>
+
+						<!-- Resume -->
+						<a download href="./RESUME_Omar_Farouk_Lamouchi.pdf" target="_blank"
+							class="group flex items-center gap-4 text-on-surface-variant hover:text-primary transition-colors">
+							<span
+								class="material-symbols-outlined text-3xl">description</span>
+
+							<div>
+								<div
+									class="text-sm font-medium uppercase tracking-wider text-on-surface-variant group-hover:text-primary transition-colors">
+									Resume
+								</div>
+								<div class="text-base font-mono text-on-surface">
+									Download PDF
+								</div>
+							</div>
+						</a>
+						<!-- Email -->
+						<a href="mailto:omarfarouklamouchi@outlook.com"
+							class="group flex items-center gap-4 text-on-surface-variant hover:text-primary transition-colors pt-4 border-t border-outline-variant">
+
+							<span class="material-symbols-outlined">arrow_forward</span>
+
+							<span class="material-symbols-outlined text-3xl">mail</span>
+							<div>
+								<div
+									class="text-sm font-medium uppercase tracking-wider text-on-surface-variant group-hover:text-primary transition-colors">
+									Email</div>
+								<div class="text-base font-mono text-on-surface">
+									omarfarouklamouchi@outlook.com</div>
+							</div>
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer
+		class="w-full py-12 px-8 mt-auto bg-black border-t border-[#484848]/15 flex flex-col md:flex-row justify-between items-center gap-6">
+		<div class="font-['Inter'] text-[12px] tracking-widest uppercase text-[#9f9d9d]">© 2024 Omar Farouk
+			Lamouchi.
+		</div>
+	</footer>
+
+	<script>
+		document.addEventListener('DOMContentLoaded', () => {
+			const navLinks = document.querySelectorAll('.nav-link');
+			// Select all sections explicitly
+			const sections = document.querySelectorAll('#hero, #about, #projects, #contact, #tech-stack');
+
+			const observerOptions = {
+				root: null,
+				rootMargin: '-30% 0px -50% 0px',  // Better threshold for when section becomes active
+				threshold: 0
+			};
+
+			const observerCallback = (entries) => {
+				entries.forEach(entry => {
+					if (entry.isIntersecting) {
+						const id = entry.target.getAttribute('id');
+
+						navLinks.forEach(link => {
+							link.classList.remove('active');
+
+							// Match href (with or without # prefix)
+							const href = link.getAttribute('href');
+							if (href === `#${id}` || (id === 'hero' && href === '#')) {
+								link.classList.add('active');
+							}
+						});
+					}
+				});
+			};
+
+			const observer = new IntersectionObserver(observerCallback, observerOptions);
+			sections.forEach(section => {
+				if (section) observer.observe(section);
+			});
+
+
+
+
+
+		});		// Draw connecting lines between about sections
+		(function () {
+			const canvas = document.getElementById('lines-canvas');
+			const aboutSection = document.querySelector('#about');
+			if (!canvas || !aboutSection) return;
+
+			function drawLines() {
+				const sections = document.querySelectorAll('[data-section]');
+				if (sections.length < 2) return;
+
+				// Get canvas dimensions
+				const rect = aboutSection.getBoundingClientRect();
+				canvas.width = rect.width;
+				canvas.height = rect.height;
+
+				const ctx = canvas.getContext('2d');
+				ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+				// Get positions of each section
+				const positions = [];
+				sections.forEach(section => {
+					const sectionRect = section.getBoundingClientRect();
+					const relativeTop = sectionRect.top - rect.top;
+					const relativeBottom = sectionRect.bottom - rect.top;
+
+					// Get center point of the section
+					const centerX = canvas.width / 2;
+					const centerY = (relativeTop + relativeBottom) / 2;
+
+					positions.push({
+						x: centerX,
+						y: centerY,
+						element: section
+					});
+				});
+
+				// Draw lines connecting all sections in order
+				ctx.beginPath();
+				ctx.strokeStyle = 'var(--primary)';
+				ctx.lineWidth = 2;
+				ctx.lineCap = 'round';
+
+				// Draw main connecting line
+				for (let i = 0; i < positions.length - 1; i++) {
+					const start = positions[i];
+					const end = positions[i + 1];
+
+					ctx.beginPath();
+					ctx.moveTo(start.x, start.y);
+
+					// Create a slightly curved path
+					const midY = (start.y + end.y) / 2;
+					const cp1x = start.x;
+					const cp1y = start.y + (end.y - start.y) * 0.3;
+					const cp2x = end.x;
+					const cp2y = end.y - (end.y - start.y) * 0.3;
+
+					ctx.bezierCurveTo(cp1x, cp1y, cp2x, cp2y, end.x, end.y);
+					ctx.stroke();
+				}
+
+				// Draw decorative dots at each section
+				positions.forEach(pos => {
+					ctx.beginPath();
+					ctx.arc(pos.x, pos.y, 6, 0, 2 * Math.PI);
+					ctx.fillStyle = 'var(--primary)';
+					ctx.fill();
+
+					ctx.beginPath();
+					ctx.arc(pos.x, pos.y, 3, 0, 2 * Math.PI);
+					ctx.fillStyle = 'var(--surface)';
+					ctx.fill();
+
+					// Draw pulsing ring
+					ctx.beginPath();
+					ctx.arc(pos.x, pos.y, 10, 0, 2 * Math.PI);
+					ctx.strokeStyle = 'var(--primary)';
+					ctx.lineWidth = 1;
+					ctx.stroke();
+				});
+			}
+
+			// Initial draw
+			drawLines();
+
+			// Redraw on resize and scroll
+			window.addEventListener('resize', () => {
+				setTimeout(drawLines, 100);
+			});
+
+			window.addEventListener('scroll', () => {
+				requestAnimationFrame(drawLines);
+			});
+
+			// Also redraw when any section dimensions might change
+			const observer = new ResizeObserver(() => {
+				drawLines();
+			});
+
+			const sections = document.querySelectorAll('[data-section]');
+			sections.forEach(section => observer.observe(section));
+		})();
+
+		// Floating devicons for about section with improved distribution
+		(function () {
+			const devicons = [
+				'devicon-javascript-plain',
+				'devicon-typescript-plain',
+				'devicon-python-plain',
+				'devicon-nestjs-plain',
+				'devicon-nextjs-plain',
+				'devicon-tailwindcss-plain',
+				'devicon-react-plain',
+				'devicon-nodejs-plain',
+				'devicon-postgresql-plain',
+				'devicon-php-plain',
+				'devicon-mysql-plain',
+				'devicon-mongodb-plain',
+				'devicon-html5-plain',
+				'devicon-css3-plain',
+				'devicon-docker-plain',
+				'devicon-git-plain',
+				'devicon-github-plain',
+				'devicon-neovim-plain',
+				'devicon-jest-plain',
+				'devicon-playwright-plain',
+				'devicon-postman-plain',
+				'devicon-debian-plain',
+				'devicon-linux-plain'
+			];
+
+			const aboutSection = document.querySelector('#about');
+			if (!aboutSection) return;
+
+			const iconCount = 25;
+
+			// Create a grid-based distribution system
+			const positions = [];
+			const minDistance = 15;
+
+			function isTooClose(x, y, existingPositions, minDist) {
+				for (let pos of existingPositions) {
+					const dx = Math.abs(pos.x - x);
+					const dy = Math.abs(pos.y - y);
+					const distance = Math.sqrt(dx * dx + dy * dy);
+					if (distance < minDist) {
+						return true;
+					}
+				}
+				return false;
+			}
+
+			for (let i = 0; i < iconCount; i++) {
+				let attempts = 0;
+				let x, y;
+				let placed = false;
+
+				while (attempts < 50 && !placed) {
+					let zone = Math.random();
+					if (zone < 0.3) {
+						if (Math.random() < 0.5) {
+							x = Math.random() * 15;
+						} else {
+							x = 85 + Math.random() * 15;
+						}
+						y = Math.random() * 100;
+					} else if (zone < 0.6) {
+						x = Math.random() * 100;
+						if (Math.random() < 0.5) {
+							y = Math.random() * 15;
+						} else {
+							y = 85 + Math.random() * 15;
+						}
+					} else {
+						x = Math.random() * 100;
+						y = Math.random() * 100;
+					}
+
+					if (!isTooClose(x, y, positions, minDistance)) {
+						placed = true;
+					}
+					attempts++;
+				}
+
+				if (!placed) {
+					x = Math.random() * 100;
+					y = Math.random() * 100;
+				}
+
+				positions.push({x, y});
+
+				const iconWrapper = document.createElement('div');
+				const randomIcon = devicons[Math.floor(Math.random() * devicons.length)];
+				iconWrapper.className = 'floating-icon';
+
+				const icon = document.createElement('i');
+				icon.className = randomIcon;
+				iconWrapper.appendChild(icon);
+
+				const size = Math.floor(Math.random() * 60) + 20;
+				iconWrapper.style.fontSize = `${size}px`;
+
+				iconWrapper.style.left = `${x}%`;
+				iconWrapper.style.top = `${y}%`;
+
+				const opacity = Math.random() * 0.15 + 0.05;
+				iconWrapper.style.opacity = opacity;
+
+				const duration = Math.random() * 25 + 15;
+				iconWrapper.style.animationDuration = `${duration}s`;
+
+				const delay = Math.random() * 10;
+				iconWrapper.style.animationDelay = `${delay}s`;
+
+				const rotation = Math.random() * 45;
+				iconWrapper.style.transform = `rotate(${rotation}deg)`;
+
+				if (Math.random() > 0.8) {
+					icon.style.color = 'var(--primary)';
+				}
+
+				aboutSection.appendChild(iconWrapper);
+			}
+		})();
+	</script>
+</body>
+
+<script>
+	"use strict";
+
+	const {
+		abs,
+		acos,
+		asin,
+		atan,
+		atan2,
+		ceil,
+		cos,
+		max,
+		min,
+		PI,
+		pow,
+		random,
+		round,
+		sin,
+		sqrt,
+		tan,
+	} = Math;
+	const HALF_PI = 0.5 * PI;
+	const QUART_PI = 0.25 * PI;
+	const TAU = 2 * PI;
+	const TO_RAD = PI / 180;
+	const G = 6.67 * pow(10, -11);
+	const EPSILON = 2.220446049250313e-16;
+	const rand = (n) => n * random();
+	const randIn = (_min, _max) => rand(_max - _min) + _min;
+	const randRange = (n) => n - rand(2 * n);
+	const fadeIn = (t, m) => t / m;
+	const fadeOut = (t, m) => (m - t) / m;
+	const fadeInOut = (t, m) => {
+		let hm = 0.5 * m;
+		return abs(((t + hm) % m) - hm) / hm;
+	};
+	const dist = (x1, y1, x2, y2) => sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2));
+	const angle = (x1, y1, x2, y2) => atan2(y2 - y1, x2 - x1);
+	const lerp = (a, b, t) => (1 - t) * a + t * b;
+	const clamp = (n, _min, _max) => min(max(n, _min), _max);
+	const norm = (n, _min, _max) => (n - _min) / (_max - _min);
+	const floor = (n) => n | 0;
+	const fract = (n) => n - floor(n);
+	const vh = (p) => p * window.innerHeight * 0.01;
+	const vw = (p) => p * window.innerWidth * 0.01;
+	const vmin = (p) => min(vh(p), vw(p));
+	const vmax = (p) => max(vh(p), vw(p));
+	const intToRGBA = (n) => {
+		let r, g, b, a;
+
+		n >>>= 0;
+
+		r = (n & 0xff000000) >>> 24;
+		g = (n & 0xff0000) >>> 16;
+		b = (n & 0xff00) >>> 8;
+		a = (n & 0xff) / 255;
+
+		return `rgba(${[r, g, b, a].join()})`;
+	};
+	const nearestMultiple = (n, d) => n - (n % d);
+	const drawTypes = {
+		FILL: "fill",
+		STROKE: "stroke",
+	};
+	const textAlignTypes = {
+		CENTER: "center",
+		END: "end",
+		LEFT: "left",
+		RIGHT: "right",
+		START: "start",
+	};
+	const textBaselineTypes = {
+		ALPHABETIC: "alphabetic",
+		BOTTOM: "bottom",
+		HANGING: "hanging",
+		MIDDLE: "middle",
+		TOP: "top",
+	};
+	const debounce = (fn, wait = 200) => {
+		let timeout;
+
+		return (...args) => {
+			if (timeout) clearTimeout(timeout);
+
+			timeout = setTimeout(() => fn(...args), wait);
+		};
+	};
+
+	Array.prototype.lerp = function (t = [], a = 0) {
+		this.forEach((n, i) => (this[i] = lerp(n, t[i], a)));
+	};
+
+	Float32Array.prototype.get = function (i = 0, n = 0) {
+		return this.slice(i, i + n);
+	};
+
+	class PropsArray {
+		constructor(count = 0, props = [], type = "float") {
+			this.count = count;
+			this.props = props;
+			this.spread = props.length;
+			this.values =
+				type === "float"
+					? new Float32Array(count * props.length)
+					: new Uint32Array(count * props.length);
+		}
+		get length() {
+			return this.values.length;
+		}
+		set(a = [], i = 0) {
+			this.values.set(a, i);
+		}
+		setMap(o = {}, i = 0) {
+			this.set(Object.values(o), i);
+		}
+		get(i = 0) {
+			return this.values.get(i, this.spread);
+		}
+		getMap(i = 0) {
+			return this.get(i).reduce((r, v, i) => {
+				r[this.props[i]] = v;
+
+				return r;
+			}, {});
+		}
+		forEach(cb) {
+			let i = 0;
+
+			for (; i < this.length; i += this.spread) {
+				cb(this.get(i), i, this);
+			}
+		}
+		map(cb) {
+			let i = 0;
+
+			for (; i < this.length; i += this.spread) {
+				this.set(cb(this.get(i), i, this), i);
+			}
+		}
+		async *read() {
+			let i = 0;
+
+			for (; i < this.length; i += this.spread) {
+				yield {index: i, value: this.get(i)};
+			}
+		}
+	}
+
+	function createOffscreenCanvas(width, height) {
+		let _canvas;
+
+		if (typeof OffscreenCanvas !== "undefined") {
+			_canvas = new OffscreenCanvas(parseFloat(width), parseFloat(height));
+		} else {
+			_canvas = createCanvas(width, height);
+		}
+
+		return _canvas;
+	}
+
+	function createCanvas(width, height) {
+		const canvas = document.createElement("canvas");
+
+		canvas.width = width;
+		canvas.height = height;
+
+		return canvas;
+	}
+
+	function createContext2D(
+		width = innerWidth,
+		height = innerHeight,
+		contextAttributes
+	) {
+		return createCanvas(width, height).getContext("2d", contextAttributes);
+	}
+
+	function createOffscreenContext2D(
+		width = innerWidth,
+		height = innerHeight,
+		contextAttributes
+	) {
+		return createOffscreenCanvas(width, height).getContext(
+			"2d",
+			contextAttributes
+		);
+	}
+
+	function createRenderingContext(containerId) {
+		const contextAttributes = {
+			alpha: true,
+			desynchronized: true,
+		};
+
+		const heroSection = document.getElementById(containerId);
+
+		heroSection.style.position = "relative";
+		heroSection.style.overflow = "hidden";
+
+		const ctx = createContext2D(heroSection.clientWidth, heroSection.clientHeight, contextAttributes);
+		const buffer = createOffscreenContext2D(heroSection.clientWidth, heroSection.clientHeight, contextAttributes);
+
+		ctx.canvas.style.position = "absolute";
+		ctx.canvas.style.top = "0";
+		ctx.canvas.style.left = "0";
+		ctx.canvas.style.width = "100%";
+		ctx.canvas.style.height = "100%";
+		ctx.canvas.style.objectFit = "cover";
+		ctx.canvas.style.zIndex = "0";
+		ctx.canvas.style.pointerEvents = "none";
+
+		heroSection.appendChild(ctx.canvas);
+
+		const heroContent = heroSection.querySelector('.hero-content');
+		if (heroContent) {
+			heroContent.style.position = "relative";
+			heroContent.style.zIndex = "1";
+		}
+
+		return {
+			buffer,
+			ctx,
+			container: heroSection
+		};
+	}
+
+	const particleCount = 2000;
+	const particlePropCount = 9;
+	const particlePropsLength = particleCount * particlePropCount;
+	const spawnRadius = rand(150) + 150;
+	const noiseSteps = 6;
+
+	let center;
+	let tick;
+	let simplex;
+	let particleProps;
+	let renderingContext;
+
+	function setup() {
+		const heroSection = document.getElementById('hero');
+		if (!heroSection) {
+			console.error('Hero section with id "hero" not found');
+			return;
+		}
+
+		renderingContext = createRenderingContext('hero');
+		tick = 0;
+		center = [];
+		resize();
+		createParticles();
+		draw();
+	}
+
+	function createParticles() {
+		simplex = new SimplexNoise();
+		particleProps = new Float32Array(particleCount * particlePropCount);
+
+		let i;
+
+		for (i = 0; i < particlePropsLength; i += particlePropCount) {
+			initParticle(i);
+		}
+	}
+
+	function initParticle(i) {
+		let iy, ih, rd, rt, cx, sy, x, y, s, rv, vx, vy, t, h, w, l, ttl;
+
+		iy = i + 1;
+		ih = 0.5 * i | 0;
+		rd = rand(spawnRadius);
+		rt = rand(TAU);
+		cx = cos(rt);
+		sy = sin(rt);
+		x = center[0] + cx * rd;
+		y = center[1] + sy * rd;
+		rv = randIn(0.1, 1);
+		s = randIn(1, 8);
+		vx = rv * cx * 0.1;
+		vy = rv * sy * 0.1;
+		w = randIn(0.1, 2);
+		h = randIn(160, 260);
+		l = 0;
+		ttl = randIn(50, 200);
+
+		particleProps.set([x, y, vx, vy, s, h, w, l, ttl], i);
+	}
+
+	function drawParticle(i) {
+		let n, dx, dy, dl, c;
+		let [x, y, vx, vy, s, h, w, l, ttl] = particleProps.get(i, particlePropCount);
+
+		n = simplex.noise3D(x * 0.0025, y * 0.0025, tick * 0.0005) * TAU * noiseSteps;
+		vx = lerp(vx, cos(n), 0.05);
+		vy = lerp(vy, sin(n), 0.05);
+		dx = x + vx * s;
+		dy = y + vy * s;
+		dl = fadeInOut(l, ttl);
+		c = `hsla(${h},50%,60%,${dl})`;
+
+		l++;
+
+		renderingContext.buffer.save();
+		renderingContext.buffer.lineWidth = dl * w + 1;
+		renderingContext.buffer.strokeStyle = c;
+		renderingContext.buffer.beginPath();
+		renderingContext.buffer.moveTo(x, y);
+		renderingContext.buffer.lineTo(dx, dy);
+		renderingContext.buffer.stroke();
+		renderingContext.buffer.closePath();
+		renderingContext.buffer.restore();
+
+		particleProps.set([dx, dy, vx, vy, s, h, w, l, ttl], i);
+
+		(checkBounds(x, y) || l > ttl) && initParticle(i);
+	}
+
+	function checkBounds(x, y) {
+		return (
+			x > renderingContext.buffer.canvas.width ||
+			x < 0 ||
+			y > renderingContext.buffer.canvas.height ||
+			y < 0
+		);
+	}
+
+	function resize() {
+		if (!renderingContext) return;
+
+		const width = renderingContext.container.clientWidth;
+		const height = renderingContext.container.clientHeight;
+
+		renderingContext.buffer.canvas.width = width;
+		renderingContext.buffer.canvas.height = height;
+
+		renderingContext.buffer.drawImage(renderingContext.ctx.canvas, 0, 0);
+
+		renderingContext.ctx.canvas.width = width;
+		renderingContext.ctx.canvas.height = height;
+
+		renderingContext.ctx.drawImage(renderingContext.buffer.canvas, 0, 0);
+
+		center[0] = 0.5 * width;
+		center[1] = 0.5 * height;
+	}
+
+	function draw() {
+		if (!renderingContext) return;
+
+		tick++;
+		renderingContext.buffer.clearRect(0, 0, renderingContext.buffer.canvas.width, renderingContext.buffer.canvas.height);
+
+		renderingContext.ctx.fillStyle = 'rgba(0,0,0,0.1)';
+		renderingContext.ctx.fillRect(0, 0, renderingContext.buffer.canvas.width, renderingContext.buffer.canvas.height);
+
+		let i = 0;
+
+		for (; i < particlePropsLength; i += particlePropCount) {
+			drawParticle(i);
+		}
+
+		renderingContext.ctx.save();
+		renderingContext.ctx.filter = 'blur(8px)';
+		renderingContext.ctx.globalCompositeOperation = 'lighten';
+		renderingContext.ctx.drawImage(renderingContext.buffer.canvas, 0, 0);
+		renderingContext.ctx.restore();
+
+		renderingContext.ctx.save();
+		renderingContext.ctx.globalCompositeOperation = 'lighter';
+		renderingContext.ctx.drawImage(renderingContext.buffer.canvas, 0, 0);
+		renderingContext.ctx.restore();
+
+		window.requestAnimationFrame(draw);
+	}
+
+	window.addEventListener("load", setup);
+	window.addEventListener("resize", debounce(() => {
+		if (renderingContext) {
+			resize();
+		}
+	}, 100));
+</script>
+
+
+<script>
+	// Mobile sidebar functionality
+	document.addEventListener('DOMContentLoaded', () => {
+		const hamburger = document.getElementById('hamburger');
+		const sidebar = document.getElementById('sidebar');
+		const overlay = document.getElementById('sidebarOverlay');
+		const navLinks = document.querySelectorAll('.sidebar .nav-link');
+
+		function openSidebar() {
+			sidebar.classList.add('open');
+			overlay.classList.add('open');
+			hamburger.classList.add('open');
+			document.body.style.overflow = 'hidden';
+		}
+
+		function closeSidebar() {
+			sidebar.classList.remove('open');
+			overlay.classList.remove('open');
+			hamburger.classList.remove('open');
+			document.body.style.overflow = '';
+		}
+
+		hamburger.addEventListener('click', () => {
+			if (sidebar.classList.contains('open')) {
+				closeSidebar();
+			} else {
+				openSidebar();
+			}
+		});
+
+		overlay.addEventListener('click', closeSidebar);
+
+		navLinks.forEach(link => {
+			link.addEventListener('click', (e) => {
+				const href = link.getAttribute('href');
+				if (href && href !== '#') {
+					e.preventDefault();
+					closeSidebar();
+					const targetId = href.substring(1);
+					const targetSection = document.getElementById(targetId);
+					if (targetSection) {
+						setTimeout(() => {
+							targetSection.scrollIntoView({behavior: 'smooth'});
+						}, 300);
+					}
+				} else {
+					closeSidebar();
+				}
+			});
+		});
+
+		// Active link highlighting for sidebar
+		const sections = document.querySelectorAll('#hero, #about, #projects, #contact, #tech-stack');
+		const observerOptions = {root: null, rootMargin: '-30% 0px -50% 0px', threshold: 0};
+
+		const observerCallback = (entries) => {
+			entries.forEach(entry => {
+				if (entry.isIntersecting) {
+					const id = entry.target.getAttribute('id');
+					document.querySelectorAll('.nav-link').forEach(link => {
+						link.classList.remove('active');
+						const href = link.getAttribute('href');
+						if (href === `#${id}` || (id === 'hero' && href === '#')) {
+							link.classList.add('active');
+						}
+					});
+				}
+			});
+		};
+
+		const observer = new IntersectionObserver(observerCallback, observerOptions);
+		sections.forEach(section => {if (section) observer.observe(section);});
+	});
+
+		// Keep all your existing scripts (drawLines, floating icons, particle animation, etc.)
+		// ... they remain unchanged ...
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/simplex-noise/2.4.0/simplex-noise.min.js"></script>
+
+</html>
